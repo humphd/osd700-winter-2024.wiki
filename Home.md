@@ -31,7 +31,13 @@ If you are active on the project, please add your information below:
 
 | Name | GitHub | Blog |
 |------|--------|------|
-|David Humphrey | [humphd](https://github.com/humphd) | https://blog.humphd.org |
+| David Humphrey | [humphd](https://github.com/humphd) | https://blog.humphd.org |
+| Amnish Singh Arora | [Amnish04](https://github.com/Amnish04) | https://dev.to/amnish04 |
+| Rachit Chawla | [Rachit1313](https://github.com/Rachit1313) | https://dev.to/rachit1313 |
+| Katie Liu | [kliu57](https://github.com/kliu57) | https://dev.to/katiel | 
+| Mingming Ma | [mingming-ma](https://github.com/mingming-ma) | https://dev.to/mingming-ma |
+| Yumei Wang | [WangGithub0](https://github.com/WangGithub0) | https://dev.to/wanggithub0 |
+| Roy J. Wignarajah | [rjwignar](https://github.com/rjwignar) | https://dev.to/rjwignar |
 
 ## Schedule
 
