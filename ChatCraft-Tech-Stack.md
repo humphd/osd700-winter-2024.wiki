@@ -3,7 +3,7 @@
 ChatCraft uses many different technologies, some of which you'll know, others that are new.  Pick two of the following to research, learn, and present on next week (Wed) to the rest of the team for **10 minutes**.  Add your name beside it, so it's clear that you've chosen it:
 
 - TypeScript
-- React Router
+- React Router - Amnish
 - ChakraUI
 - pnpm
 - CloudFlare Pages
