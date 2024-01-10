@@ -59,8 +59,8 @@ Each week two students will play the role of Sheriff (see [[How to be a Sheriff]
 | 6 - Feb 12  | Planning 1.4, Release 1.3  | Primary - TBD, Amnish | 
 | 7 - Feb 19  | Planning 1.5, Release 1.4  | Primary - TBD, Backup - TBD |
 | Study Week  |                            |                             |
-| 8 - Mar 4   | Planning 1.6, Release 1.5  | Primary - Katie, Backup - Yumei Wang |
-| 9 - Mar 11  | Planning 1.7, Release 1.6  | Primary - Yumei Wang, Backup - Katie |
+| 8 - Mar 4   | Planning 1.6, Release 1.5  | Primary - Katie, Backup - Yumei |
+| 9 - Mar 11  | Planning 1.7, Release 1.6  | Primary - Yumei, Backup - Katie |
 | 10 - Mar 18 | Planning 1.8, Release 1.7  | Primary - TBD, Backup - TBD |
 | 11 - Mar 25 | Planning 1.9, Release 1.8  | Primary - TBD, Backup - TBD |
 | 12 - Apr 1  | Planning 2.0a, Release 1.9 | Primary - TBD, Backup - TBD |
