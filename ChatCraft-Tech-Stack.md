@@ -18,3 +18,5 @@ ChatCraft uses many different technologies, some of which you'll know, others th
 - OpenAI
 - OpenRouter.ai
 - GPT-4
+- Whisper
+- LLama2
