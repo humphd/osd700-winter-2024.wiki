@@ -7,12 +7,12 @@ ChatCraft uses many different technologies, some of which you'll know, others th
 - ChakraUI
 - pnpm
 - CloudFlare Pages
-- CloudFlare R2
+- CloudFlare R2 - Roy
 - Vite
 - Vitest
 - Dexie
 - esbuild
-- WASM
+- WASM - Roy
 - MermaidJS
 - sops
 - OpenAI
