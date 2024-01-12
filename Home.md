@@ -55,14 +55,14 @@ Each week two students will play the role of Sheriff (see [[How to be a Sheriff]
 | 2 - Jan 15  | Learning, Prototyping      | David Humphrey              |
 | 3 - Jan 22  | Planning, Milestones       | David Humphrey              |
 | 4 - Jan 29  | Planning 1.2, Release 1.1  | Primary - TBD, Backup - TBD |
-| 5 - Feb 5   | Planning 1.3, Release 1.2  | Amnish, Backup - TBD |
-| 6 - Feb 12  | Planning 1.4, Release 1.3  | Primary - TBD, Amnish | 
+| 5 - Feb 5   | Planning 1.3, Release 1.2  | Primary - TBD, Backup - Amnish |
+| 6 - Feb 12  | Planning 1.4, Release 1.3  | Primary - Amnish, Backup - TBD | 
 | 7 - Feb 19  | Planning 1.5, Release 1.4  | Primary - TBD, Backup - Katie |
 | Study Week  |                            |                             |
 | 8 - Mar 4   | Planning 1.6, Release 1.5  | Primary - Katie, Backup - Yumei |
 | 9 - Mar 11  | Planning 1.7, Release 1.6  | Primary - Yumei, Backup - Katie |
-| 10 - Mar 18 | Planning 1.8, Release 1.7  | Primary - TBD, Backup - TBD |
-| 11 - Mar 25 | Planning 1.9, Release 1.8  | Primary - TBD, Backup - TBD |
+| 10 - Mar 18 | Planning 1.8, Release 1.7  | Primary - Amnish, Backup - TBD |
+| 11 - Mar 25 | Planning 1.9, Release 1.8  | Primary - TBD, Backup - Amnish |
 | 12 - Apr 1  | Planning 2.0a, Release 1.9 | Primary - TBD, Backup - TBD |
 | 13 - Apr 8  | Release 2.0a               | Primary - TBD, Backup - TBD |
 | 14 - Apr 15 | Release 2.0                | Primary - Katie, Backup - TBD |
