@@ -17,6 +17,6 @@ ChatCraft uses many different technologies, some of which you'll know, others th
 - sops - Mingming
 - OpenAI
 - OpenRouter.ai
-- GPT-4 - Katie
+- GPT-4
 - Whisper - Mingming
 - LLama2
