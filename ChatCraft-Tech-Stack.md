@@ -13,7 +13,7 @@ ChatCraft uses many different technologies, some of which you'll know, others th
 - Dexie
 - esbuild
 - WASM - Roy
-- MermaidJS
+- MermaidJS - Katie
 - sops - Mingming
 - OpenAI
 - OpenRouter.ai
