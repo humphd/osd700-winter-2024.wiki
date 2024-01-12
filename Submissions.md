@@ -4,4 +4,4 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Student Name           |  URL, URL, ...   | URL, URL, ...                   |
+| Katie Liu              |  [Blog](https://dev.to/katiel/working-with-chatcraft-29ff)            | URL, URL, ...                   |
