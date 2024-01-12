@@ -14,7 +14,7 @@ ChatCraft uses many different technologies, some of which you'll know, others th
 - esbuild
 - WASM - Roy
 - MermaidJS
-- sops
+- sops - Mingming
 - OpenAI
 - OpenRouter.ai
 - GPT-4
