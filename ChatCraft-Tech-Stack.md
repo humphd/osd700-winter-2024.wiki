@@ -5,7 +5,7 @@ ChatCraft uses many different technologies, some of which you'll know, others th
 - TypeScript - Rachit
 - React Router - Amnish
 - ChakraUI - Katie
-- pnpm
+- pnpm - Yumei
 - CloudFlare Pages - Yumei
 - CloudFlare R2 - Roy
 - Vite - Rachit
