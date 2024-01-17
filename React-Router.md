@@ -90,3 +90,27 @@ We can **access** this returned data with [useLoaderData](https://reactrouter.co
 <div align="center">
 <img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/28380eb8-b4a0-4a04-929b-2acc66184318" alt="useLoaderData"/>
 </div>
+
+### action Function
+
+[Action functions](https://reactrouter.com/en/main/route/action) are called whenever the app sends a non-get submission ("post", "put", "patch", "delete") to your route.
+
+In [ChatCraft](https://github.com/tarasglek/chatcraft.org), this feature is used in **delete route** for a chat.
+
+<div align="center">
+<img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/991a2428-b70a-41a9-9ed9-94d0af378932" alt="useLoaderData"/>
+</div>
+
+Let's break it down. Its a very basic function that extracts the `id` url param and attempts to perform a **delete** operation against it. In any case after that, it makes use of the [redirect](https://reactrouter.com/en/main/fetch/redirect) helper to return an **HTTP Response** like the following
+
+<div align="center">
+<img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/cf911347-ab7e-462e-83e8-a2e7fad59955" alt="redirect helper"/>
+</div>
+
+which redirects the application to "/" route as specified,
+
+<div align="center">
+<img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/6118b352-4cae-4f41-b596-441654983cbe" alt="root route"/>
+</div>
+
+As with any other route, the loader function is executed which in this case tries to find the most recent chat belonging to user, and redirects to a dynamic route that shows that chat. If there is no chat left, it redirects to the application to the route that creates a new chat. Both of those routes we have already discussed above.
