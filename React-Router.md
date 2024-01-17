@@ -58,3 +58,31 @@ The following configuration in **src/router.tsx** is making that happen!
 <div align="center">
 <img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/e1574ea4-5d13-4953-90ad-d824c791ded5" alt="Route Config"/>
 </div>
+
+### loader Property
+
+In the previous screenshot, you might have noticed a [loader](https://reactrouter.com/en/main/route/loader) function set for the route that we did not discuss about. We can define it for any route and what it does is essentially, **provide data** to the route element or perform some actions before it is loaded.
+
+In our case, we have the following function that checks the [dynamic url param](https://reactrouter.com/en/main/route/route#dynamic-segments) `id` to determine if that chat exists. If it doesn't then a new chat with the corresponding `id` is created, and `id` is returned in any case.
+
+[**src/router.tsx**](https://github.com/tarasglek/chatcraft.org/blob/main/src/router.tsx#L64)
+```tsx
+async loader({ params }) {
+  // If we try to load a chat, and it doesn't exist, create it first
+  // so that we have something to render.
+  const { id } = params;
+  if (id && !(await ChatCraftChat.find(id))) {
+    const chat = new ChatCraftChat({ id });
+    await chat.save();
+  }
+  return id;
+},
+```
+
+We can **access** this returned data with [useLoaderData](https://reactrouter.com/en/main/hooks/use-loader-data) hook inside the rendered element.
+
+[**LocalChat.tsx**](https://github.com/tarasglek/chatcraft.org/blob/main/src/Chat/LocalChat.tsx)
+
+<div align="center">
+<img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/28380eb8-b4a0-4a04-929b-2acc66184318" alt="useLoaderData"/>
+</div>
