@@ -16,8 +16,27 @@ When you are building a React **web application**, you typically use **react-rou
 
 In summary, while react-router provides the core routing functionality, react-router-dom essentially a wrapper around the core react-router package that includes the web-specific components and utilities, making it the preferred choice for web development with React.
 
-That is the reason we use react-router-dom in [ChatCraft](https://github.com/tarasglek/chatcraft.org)
+That is the reason we use react-router-dom in [ChatCraft](https://github.com/tarasglek/chatcraft.org).
 
 <div align="center">
 <img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/5d66cc48-5084-432a-83ca-53ef04a06ba0" alt="React Router DOM used"/>
+</div>
+
+## Demo
+
+Let's see how react router is used inside the project.
+
+There are [different types](https://reactrouter.com/en/main/routers/picking-a-router) of routers provided by react-router-dom, and all of them serve different purpose. But since [ChatCraft](https://github.com/tarasglek/chatcraft.org) is a web app, it makes use of the [BrowserRouter](https://reactrouter.com/en/main/router-components/browser-router#basename) that navigates using the browser's [built-in history stack](https://developer.mozilla.org/en-US/docs/Web/API/History_API).
+
+[**src/router.tsx**](https://github.com/tarasglek/chatcraft.org/blob/main/src/router.tsx)
+
+<div align="center">
+<img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/eb4a6b34-272b-4248-90f9-2a3e8fd45023" alt="createBrowserRouter"/>
+</div>
+
+[**src/router.tsx**](https://github.com/tarasglek/chatcraft.org/blob/main/src/router.tsx) contains the entire route configuration that is imported and used in the **entry point** of the application ([main.tsx](https://github.com/tarasglek/chatcraft.org/blob/main/src/main.tsx)), such that the element configured for the [root route](https://reactrouter.com/en/main/start/tutorial#the-root-route) is used as the root layout of the **application**.
+
+[**main.tsx**](https://github.com/tarasglek/chatcraft.org/blob/main/src/main.tsx)
+<div align="center">
+<img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/11c9751c-4fab-4ae2-9e23-a5ea1fcca187" alt="Entry Point"/>
 </div>
