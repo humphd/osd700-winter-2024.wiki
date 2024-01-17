@@ -1,4 +1,6 @@
-# What is Chakra UI?![chakra and react](https://github.com/humphd/osd700-winter-2024/assets/98062538/496513c8-9cf3-4c84-8ef0-eb13daa84fd2)
+# What is Chakra UI?
+
+![chakra and react](https://github.com/humphd/osd700-winter-2024/assets/98062538/496513c8-9cf3-4c84-8ef0-eb13daa84fd2)
 
 [ChakraUI](https://chakra-ui.com/) is a [React](https://react.dev/) UI component library and framework.
 
