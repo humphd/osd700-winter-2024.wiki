@@ -10,3 +10,15 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mingming Ma            | [Blog](https://dev.to/mingming-ma/unlocking-secrets-continue-chatcraft-journey-in-osd700-h92) | URL, URL, ... |
 | Amnish Singh Arora            | [Blog](https://dev.to/amnish04/joining-chatcraftorg-279f) | URL, URL, ... |
 | Rachit Chawla              |  [Blog](https://dev.to/rachit1313/setting-up-chatcraftorg-bdd)            | URL, URL, ...                   |
+
+
+## Week 2
+
+|Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
+|------------------------|------------------|---------------------------------|
+| Katie Liu              | Blog | [Chakra UI wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-Chakra-UI), [Mermaid JS wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-Mermaid-JS), [PR#348](https://github.com/tarasglek/chatcraft.org/pull/348) |
+| Yumei Wang             | Blog | URL, URL, ... |        
+| Roy J. Wignarajah      | Blog | URL, URL, ... |
+| Mingming Ma            | Blog | URL, URL, ... |
+| Amnish Singh Arora     | Blog | URL, URL, ... |
+| Rachit Chawla          | Blog | URL, URL, ... |
