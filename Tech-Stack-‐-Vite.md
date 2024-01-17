@@ -1,0 +1,1 @@
+https://miro.medium.com/v2/resize:fit:828/format:webp/1*oF-3BbVPcyJEnxCo5kZQBw.png
