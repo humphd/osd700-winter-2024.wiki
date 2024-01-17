@@ -39,6 +39,10 @@ Before you start, ensure that you have [Node.js](https://nodejs.org/) and [npm](
 
 To get started with TypeScript, you need to install it globally using npm. Open your terminal and run:
 
+<img src="https://res.cloudinary.com/practicaldev/image/fetch/s--bXmT1gKh--/c_imagga_scale,f_auto,fl_progressive,h_420,q_auto,w_1000/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/31ngkoc98nj6jq6xchvp.png" alt="image" width="500" height="200">
+
 ```bash
 npm install -g typescript
+
+
 
