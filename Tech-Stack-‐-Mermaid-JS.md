@@ -6,6 +6,8 @@
 
 Instead of using websites such as [draw.io](https://app.diagrams.net/) to make diagrams, where you have to manually draw arrows and boxes, using the mermaid JS syntax, you can write code that automatically translates into diagrams.
 
+See Mermaid syntax [here](https://mermaid.js.org/intro/syntax-reference.html)
+
 # Common Uses of Mermaid JS
 
 - UML diagrams –> used to visualize aspects of your code
