@@ -114,3 +114,19 @@ which redirects the application to "/" route as specified,
 </div>
 
 As with any other route, the loader function is executed which in this case tries to find the most recent chat belonging to user, and redirects to a dynamic route that shows that chat. If there is no chat left, it redirects to the application to the route that creates a new chat. Both of those routes we have already discussed above.
+
+This is all good, but you might be wondering how did we submit a non-get request to this route, such that the **action** function got executed. ChatCraft makes use of the [useFetcher](https://reactrouter.com/en/main/hooks/use-fetcher) hook for this purpose, provided by **react-router-dom**.
+
+```tsx
+import { useFetcher } from "react-router-dom";
+
+const fetcher = useFetcher();
+
+const handleDeleteClick = () => {
+    fetcher.submit({}, { method: "post", action: `/c/${chat.id}/delete` });
+};
+```
+
+<div align="center">
+<img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/f0009609-e935-4f57-a662-5a3c22dfbfa9" alt="useFetcher"/>
+</div>
