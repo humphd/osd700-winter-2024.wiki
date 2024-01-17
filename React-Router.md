@@ -16,5 +16,8 @@ When you are building a React **web application**, you typically use **react-rou
 
 In summary, while react-router provides the core routing functionality, react-router-dom essentially a wrapper around the core react-router package that includes the web-specific components and utilities, making it the preferred choice for web development with React.
 
-That is the reason we use react-router-dom in ChatCraft
-![react-router-dom used](https://github.com/humphd/osd700-winter-2024/assets/78865303/5d66cc48-5084-432a-83ca-53ef04a06ba0)
+That is the reason we use react-router-dom in [ChatCraft](https://github.com/tarasglek/chatcraft.org)
+
+<div align="center">
+<img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/5d66cc48-5084-432a-83ca-53ef04a06ba0" alt="React Router DOM used"/>
+</div>
