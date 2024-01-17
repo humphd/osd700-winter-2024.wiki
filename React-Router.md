@@ -130,3 +130,20 @@ const handleDeleteClick = () => {
 <div align="center">
 <img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/f0009609-e935-4f57-a662-5a3c22dfbfa9" alt="useFetcher"/>
 </div>
+
+### Error Element
+
+Last but not least, we can configure an [error element](https://reactrouter.com/en/main/route/error-element) for each route that gets rendered in case of any unhandled exceptions for that route.
+
+ChatCraft has a custom `AppError` component for this purpose.
+
+<div align="center">
+<img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/302c82cc-0f4b-48d5-96ad-9f364221fecb" alt="errorElement"/>
+</div>
+
+The **errorElement** can leverage the [useRouteError](https://reactrouter.com/en/main/hooks/use-route-error) hook to access the information related to the error that occurred.
+
+<div align="center">
+<img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/aad58a14-9559-4417-a8b7-4325fa1f1959" alt="useRouteError"/>
+</div>
+
