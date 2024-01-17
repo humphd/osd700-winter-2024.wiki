@@ -1,6 +1,7 @@
 # Understanding TypeScript
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg" alt="TypeScript Logo" width="90" height="100">
+<img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*moJeTvW97yShLB7URRj5Kg.png" alt="TypeScript Logo" width="700" height="300">
+
 
 ## Introduction
 
@@ -8,9 +9,15 @@ TypeScript is a superset of JavaScript designed for large-scale application deve
 
 ## Benefits of TypeScript
 
+Typescript as superset of JavaScript
+<div align="center">
+  <img src="https://miro.medium.com/v2/resize:fit:828/format:webp/1*d3EGsRobAUhEWw4ZnVBKkQ.png" alt="imagee" width="700" height="300">
+</div>
+
 ### Static Typing
 
 TypeScript brings static typing to JavaScript, enabling developers to define types for variables, parameters, and return values. This helps catch type-related errors early in the development process.
+
 
 ### Enhanced Tooling
 
@@ -24,11 +31,14 @@ Type annotations in TypeScript improve code readability. Developers can understa
 
 Static typing in TypeScript contributes to easier code maintenance and refactoring. Integrated Development Environments (IDEs) can offer insights into areas where changes might be needed.
 
-## Getting Started with TypeScript
+## Prerequisites
 
-### 1. Install TypeScript
+Before you start, ensure that you have [Node.js](https://nodejs.org/) and [npm](https://www.npmjs.com/) installed on your machine.
 
-To use TypeScript, install it globally using npm:
+## Installation
+
+To get started with TypeScript, you need to install it globally using npm. Open your terminal and run:
 
 ```bash
 npm install -g typescript
+
