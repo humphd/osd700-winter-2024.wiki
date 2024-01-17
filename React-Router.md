@@ -40,3 +40,21 @@ There are [different types](https://reactrouter.com/en/main/routers/picking-a-ro
 <div align="center">
 <img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/11c9751c-4fab-4ae2-9e23-a5ea1fcca187" alt="Entry Point"/>
 </div>
+
+### Associating a component with a route
+
+Every **route** can be associated with a react component that is rendered on visiting the corresponding **path**.
+
+Taking an example from the main chat route that is used for almost all purposes.
+
+<div align="center">
+<img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/84f8c8ab-09da-4fac-832a-0783a1fd6f0f" alt="Main Page"/>
+</div>
+
+In the above screenshot, we can see the [LocalChat](https://github.com/tarasglek/chatcraft.org/blob/main/src/Chat/LocalChat.tsx) component being rendered for the underlined **url**. 
+
+The following configuration in **src/router.tsx** is making that happen!
+
+<div align="center">
+<img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/e1574ea4-5d13-4953-90ad-d824c791ded5" alt="Route Config"/>
+</div>
