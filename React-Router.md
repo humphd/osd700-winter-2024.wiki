@@ -1,4 +1,4 @@
-This project uses [React Router](https://reactrouter.com/en/dev) as its [client-side routing](https://reactrouter.com/en/dev/start/overview) solution.
+[ChatCraft](https://github.com/tarasglek/chatcraft.org) uses [React Router](https://reactrouter.com/en/dev) as its [client-side routing](https://reactrouter.com/en/dev/start/overview) solution.
 
 ## The Need
 From https://www.syncfusion.com/blogs/post/react-router-vs-react-router-dom.aspx
@@ -15,3 +15,6 @@ A common question that arises in the mind of almost everyone initially is what i
 When you are building a React **web application**, you typically use **react-router-dom** rather than **react-router** directly. react-router-dom simplifies the integration of routing features into web applications and provides a more convenient API for common web-based navigation patterns.
 
 In summary, while react-router provides the core routing functionality, react-router-dom essentially a wrapper around the core react-router package that includes the web-specific components and utilities, making it the preferred choice for web development with React.
+
+That is the reason we use react-router-dom in ChatCraft
+![react-router-dom used](https://github.com/humphd/osd700-winter-2024/assets/78865303/5d66cc48-5084-432a-83ca-53ef04a06ba0)
