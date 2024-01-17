@@ -59,11 +59,15 @@ The following configuration in **src/router.tsx** is making that happen!
 <img src="https://github.com/humphd/osd700-winter-2024/assets/78865303/e1574ea4-5d13-4953-90ad-d824c791ded5" alt="Route Config"/>
 </div>
 
-### loader Property
+### loader Function
 
 In the previous screenshot, you might have noticed a [loader](https://reactrouter.com/en/main/route/loader) function set for the route that we did not discuss about. We can define it for any route and what it does is essentially, **provide data** to the route element or perform some actions before it is loaded.
 
 In our case, we have the following function that checks the [dynamic url param](https://reactrouter.com/en/main/route/route#dynamic-segments) `id` to determine if that chat exists. If it doesn't then a new chat with the corresponding `id` is created, and `id` is returned in any case.
+
+From the [official docs](https://reactrouter.com/en/main/start/tutorial#url-params-in-loaders),
+> Dynamic segments will match dynamic (changing) values in that position of the URL, like the contact ID. We call these values in the URL "URL Params", or just "params" for short.
+These params are passed to the loader with keys that match the dynamic segment. For example, our segment is named :contactId so the value will be passed as params.contactId.
 
 [**src/router.tsx**](https://github.com/tarasglek/chatcraft.org/blob/main/src/router.tsx#L64)
 ```tsx
