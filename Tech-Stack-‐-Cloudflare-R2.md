@@ -51,3 +51,6 @@ During development, a local version of Cloudflare can be launched (along with ot
 ```bash
 pnpm dev-functions
 ```
+
+## More information
+More information on Cloudflare R2 can be found on the [Cloudflare R2 docs](https://developers.cloudflare.com/r2/get-started/)
