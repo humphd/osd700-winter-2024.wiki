@@ -60,7 +60,7 @@ webpack, a commonly employed bundler, falls behind Vite in speed due to its dist
 
 ## Disadvantages 
 
-Drawbacks include the use of distinct tools for bundling development and production code. While esbuild handles development, Rollup is employed for the production bundle. This approach, though rare, may introduce challenging-to-debug bugs. Code may function correctly in development, only to encounter issues after bundling for production. Personally, I've faced such problems, and instances like GitHub issues #2139 and #5803 showcase developers reporting similar challenges. This divergence in tooling for different environments poses a risk of discrepancies between the development and production code bundles, necessitating careful consideration and potential debugging efforts.
+Drawbacks include the use of distinct tools for bundling development and production code. While esbuild handles development, Rollup is employed for the production bundle. This approach, though rare, may introduce challenging-to-debug bugs. Code may function correctly in development, only to encounter issues after bundling for production. This divergence in tooling for different environments poses a risk of discrepancies between the development and production code bundles, necessitating careful consideration and potential debugging efforts.
 
 ## Getting Started with Vite
 
