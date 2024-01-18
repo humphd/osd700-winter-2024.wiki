@@ -96,7 +96,7 @@ Note that `a.out.js` is embedded **once** using the [Script element](https://dev
 Hosting this webpage on your local machine will show that "Hello world!" has been printed to the console:
 ![image](https://github.com/humphd/osd700-winter-2024/assets/78163326/e217f176-8f78-4efb-8f7c-7de7b2a82e90)
 
-### More information
+## More information
 More information can be found on the following web pages:
 - https://developer.mozilla.org/en-US/docs/WebAssembly/Concepts - Overview
 - https://developer.mozilla.org/en-US/docs/WebAssembly/C_to_wasm - Compiling a C/C++ module to WebAssembly
