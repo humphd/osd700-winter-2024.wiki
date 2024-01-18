@@ -1,4 +1,4 @@
-WebAssembly (WASM)
+[WebAssembly (WASM)](https://webassembly.org/)
 ---
 WebAssembly is an assembly-like language that runs on web applications.
 It's a compilation target for low level programming languages like C++ and Rust.
@@ -26,7 +26,7 @@ Historically, web applications were primarily written in JavaScript.
 JavaScript fulfills many use cases people have on the Web today, but there are computationally-intensive use cases, such as video editing and computer vision, that require the high-performance of low-level languages.
 Additionally, large JavaScript apps can be expensive to download, parse and compile, and mobile devices (and other resource-constrained devices) require high-performance applications to provide value to their users.
 
-Using WASM, web developers can use JavaScript to write web apps while using WASM for intensive use cases that require high performance.\
+Using WASM, web developers can use JavaScript to write web apps while using WASM for intensive use cases that require high performance.
 
 How to use WebAssembly
 ---
@@ -90,3 +90,16 @@ Below is the HTML for a sample webpage that loads a.out.js, the wrapper for our 
 </body>
 </html>
 ```
+
+Note that `a.out.js` is embedded **once** using the [Script element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script).
+
+Hosting this webpage on your local machine will show that "Hello world!" has been printed to the console:
+![image](https://github.com/humphd/osd700-winter-2024/assets/78163326/e217f176-8f78-4efb-8f7c-7de7b2a82e90)
+
+### More information
+More information can be found on the following web pages:
+- https://developer.mozilla.org/en-US/docs/WebAssembly/Concepts - Overview
+- https://developer.mozilla.org/en-US/docs/WebAssembly/C_to_wasm - Compiling a C/C++ module to WebAssembly
+- https://developer.mozilla.org/en-US/docs/WebAssembly/JavaScript_interface - WebAssembly JavaScript API
+- https://webassembly.org/docs/use-cases/ - Use Cases
+- https://developer.mozilla.org/en-US/docs/WebAssembly/Using_the_JavaScript_API
