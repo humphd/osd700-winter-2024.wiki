@@ -24,6 +24,9 @@ This can often lead to unexpected costs for clients.
 Cloudflare R2 **does not** charge egress fees, making it a popular S3-compatible storage solution.
 
 ### Cost comparison to AWS S3
+S3 pricing information obtained from https://aws.amazon.com/s3/pricing/
+
+R2 pricing information obtained from https://developers.cloudflare.com/r2/pricing/
 
 #### AWS S3 storage costs:
 
@@ -37,7 +40,7 @@ Cloudflare R2 **does not** charge egress fees, making it a popular S3-compatible
 
 ![image](https://github.com/humphd/osd700-winter-2024/assets/78163326/4f166f89-0489-40a7-b283-506641418ea8)
 
-#### R2 egress fees: *None!*
+#### R2 egress fees: **None!**
 
 R2 already has cheaper storage rates than S3 standard, but also charges no egress fees.
 
