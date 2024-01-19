@@ -18,7 +18,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |------------------------|------------------|---------------------------------|
 | Katie Liu              | Blog | [Chakra UI wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-Chakra-UI), [Mermaid JS wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-Mermaid-JS), [PPT](https://seneca-my.sharepoint.com/:p:/g/personal/kliu57_myseneca_ca/EZDlzccj-NxHkWO4USeVAm8BezI5HeFB-iGYFvlUql9dPw?e=P68qBY), [PR#348](https://github.com/tarasglek/chatcraft.org/pull/348) |
 | Yumei Wang             | Blog | URL, URL, ... |        
-| Roy J. Wignarajah      | Blog | URL, URL, ... |
+| Roy J. Wignarajah      | Blog | [Cloudflare R2 wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-Cloudflare-R2), [WebAssembly wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-WebAssembly-(WASM)), ... |
 | Mingming Ma            | Blog | URL, URL, ... |
 | Amnish Singh Arora     | Blog | URL, URL, ... |
 | Rachit Chawla          | Blog | URL, URL, ... |
