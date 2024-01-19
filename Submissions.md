@@ -16,7 +16,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Katie Liu              | Blog | [Chakra UI wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-Chakra-UI), [Mermaid JS wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-Mermaid-JS), [PPT](https://seneca-my.sharepoint.com/:p:/g/personal/kliu57_myseneca_ca/EZDlzccj-NxHkWO4USeVAm8BezI5HeFB-iGYFvlUql9dPw?e=P68qBY), [PR#348](https://github.com/tarasglek/chatcraft.org/pull/348) |
+| Katie Liu              | Blog | [Chakra UI wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-Chakra-UI),[Mermaid JS wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-Mermaid-JS),[PPT](https://seneca-my.sharepoint.com/:p:/g/personal/kliu57_myseneca_ca/EZDlzccj-NxHkWO4USeVAm8BezI5HeFB-iGYFvlUql9dPw?e=P68qBY),[PR#348](https://github.com/tarasglek/chatcraft.org/pull/348),[PR#328 review](https://github.com/tarasglek/chatcraft.org/pull/328#pullrequestreview-1820101448),[PR#342 review](https://github.com/tarasglek/chatcraft.org/pull/342#pullrequestreview-1827969446)|
 | Yumei Wang             | Blog | URL, URL, ... |        
 | Roy J. Wignarajah      | Blog | [Cloudflare R2 wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-Cloudflare-R2), [WebAssembly wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-WebAssembly-(WASM)), [PR#338](https://github.com/tarasglek/chatcraft.org/pull/338)... |
 | Mingming Ma            | Blog | URL, URL, ... |
