@@ -6,7 +6,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |------------------------|------------------|---------------------------------|
 | Katie Liu              |  [Blog](https://dev.to/katiel/working-with-chatcraft-29ff)            | URL, URL, ...                   |
 | Yumei Wang             |  [Blog](https://dev.to/wanggithub0/a-web-app-companion-for-using-gpt-chatcraft-262)            | https://github.com/tarasglek/chatcraft.org/pull/328|        
-| Roy J. Wignarajah      | [Blog](https://dev.to/rjwignar/more-adventures-in-open-source-development-chatcraft-1f39) | URL, URL, ... |
+| Roy J. Wignarajah      | [Blog](https://dev.to/rjwignar/more-adventures-in-open-source-development-chatcraft-1f39) | [PR#338](https://github.com/tarasglek/chatcraft.org/pull/338), URL, ... |
 | Mingming Ma            | [Blog](https://dev.to/mingming-ma/unlocking-secrets-continue-chatcraft-journey-in-osd700-h92) | URL, URL, ... |
 | Amnish Singh Arora            | [Blog](https://dev.to/amnish04/joining-chatcraftorg-279f) | URL, URL, ... |
 | Rachit Chawla              |  [Blog](https://dev.to/rachit1313/setting-up-chatcraftorg-bdd)            | URL, URL, ...                   |
