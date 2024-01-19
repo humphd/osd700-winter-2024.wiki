@@ -103,5 +103,4 @@ The file [keys.enc.yaml](https://github.com/tarasglek/chatcraft.org/blob/6434350
 SSH keys can be used with age (via `ssh-to-age`) to encrypt data with sops, leveraging existing SSH infrastructure for a different purpose (file encryption). The actual encryption and decryption of the file are performed by age when you use age keys with sops.
 
 # Using SOPS in ChatCraft
-Check this [Working with Secrets using sops](https://github.com/tarasglek/chatcraft.org/blob/main/README.sops.md) out for the process.
-
+Check out this guide [Working with Secrets using sops](https://github.com/tarasglek/chatcraft.org/blob/main/README.sops.md) for the process.
