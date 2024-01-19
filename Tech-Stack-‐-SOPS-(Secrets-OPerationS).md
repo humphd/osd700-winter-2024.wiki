@@ -23,6 +23,15 @@ sops:
   azure_kv: []
   hc_vault: []
   age:
+    - recipient: age10046dq0uszmlxjlzh9eycahjdf8gu0glwpxcpgu668zvqx9z24msr5ch3n
+      enc: |
+        -----BEGIN AGE ENCRYPTED FILE-----
+        YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBSbmx0ODgxN3hkejlXRzln
+        aXVIY1BNMG5JYWZYNXVWakpkV2NacDFiaFRvCklPNVBwV3hRZHBNc3dhZmt6R1Fn
+        TmcyYVpBNGlCdzk5RnVXb3ZkbmVVV28KLS0tIGVydWgvbE9vNTR0OWV3QmpZLzB1
+        SnIrcm9HYW5MQVZaR1UvRHBpLzdraHMKF63sw08pXQngHh3blbbjUpELyeXm9k3t
+        jKOiX/cyr+Kjk3PmdWzCUqrUwZqaxSobZwUyEa5GM+wlztJLyR02wQ==
+        -----END AGE ENCRYPTED FILE-----
 ```
 
 ## Encryption
@@ -65,7 +74,7 @@ When encrypting a file with age, you can specify multiple recipients by providi
 Decryption
 When a recipient wants to decrypt the file, they use their private key to decrypt their specific header to retrieve the file's encryption key. Once they have the file's encryption key, they can decrypt the rest of the file to access the secrets.
 
-The file [keys.enc.yaml](https://github.com/tarasglek/chatcraft.org/blob/643435039291f75ab3229ac12c5e9d4a5e921546/sops/keys.enc.yaml#L10-L18) shows the recipients' public age key:
+The file [keys.enc.yaml](https://github.com/tarasglek/chatcraft.org/blob/643435039291f75ab3229ac12c5e9d4a5e921546/sops/keys.enc.yaml#L10-L18) shows the recipients' public age keys:
 
 ```yaml
   age:
