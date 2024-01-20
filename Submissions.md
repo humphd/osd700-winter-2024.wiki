@@ -20,5 +20,5 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Yumei Wang             | Blog | URL, URL, ... |        
 | Roy J. Wignarajah      | Blog | [Cloudflare R2 wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-Cloudflare-R2), [WebAssembly wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-WebAssembly-(WASM)), [PR#338](https://github.com/tarasglek/chatcraft.org/pull/338)... |
 | Mingming Ma            | Blog | URL, URL, ... |
-| Amnish Singh Arora     | Blog | URL, URL, ... |
+| Amnish Singh Arora     | Blog | [React Router wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-React-Router), [PR#342](https://github.com/tarasglek/chatcraft.org/pull/342), [PR#351](https://github.com/tarasglek/chatcraft.org/pull/351), [PPT](https://seneca-my.sharepoint.com/:p:/g/personal/asarora1_myseneca_ca/EdJajrXsnL5EooL7fOGuhJoB5KmJZutMC0dDu_5DafREwA?e=BdWJpy), [PR#348_Review](https://github.com/tarasglek/chatcraft.org/pull/348) |
 | Rachit Chawla          | Blog | URL, URL, ... |
