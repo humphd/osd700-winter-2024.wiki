@@ -14,6 +14,7 @@ If you are scheduled to be Sheriff and can't perform your duties for some reason
 
 The single most important responsibility of a Sheriff is to be available to the team to help solve issues that would otherwise keep the tree from being open and green.  This includes:
 
+- Sheriff duties begin on the Wednesday of the weekly triage and lasts 7 days
 - Being available. Sheriffs are first-among-peers and ready to help the community with whatever is going wrong.
 - Monitoring all of our systems for possible issues or failure, including GitHub, PRs, CI, Prod, and other Infrastructure
 - Communicating with the team when issues arise. Sheriffs help maintain calm and facilitate timely communication.
