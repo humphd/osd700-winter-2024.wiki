@@ -47,7 +47,7 @@ After the initial course intro and ramp-up period, each week will look the same:
 - Plan upcoming Release
 - Complete current Release
 
-Each week two students will play the role of Sheriff (see [[How to be a Sheriff]]), with a third as backup in case of emergency.  The Sheriffs are responsible for managing the project, running meetings, and releases, as well as keeping everyone on track.  All students will play this role multiple times during the term.
+Each week two students will play the role of Sheriff (see [[How to be a Sheriff]]), with a third as backup in case of emergency.  The Sheriffs are responsible for managing the project, running meetings, and releases, as well as keeping everyone on track.  All students will play this role multiple times during the term. Sheriff duties begin the Wednesday of that week (ex: the Wednesday of week 4 is Jan 31) and lasts 7 days.
 
 |Week         | ChatCraft                  | Sheriffs                    |
 |-------------|----------------------------|-----------------------------|
