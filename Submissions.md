@@ -22,3 +22,14 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mingming Ma            | [Blog](https://dev.to/mingming-ma/sops-and-rendering-latex-39c5) | [SOPS wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-SOPS-(Secrets-OPerationS)), [Whisper wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-Whisper) , [PR#349](https://github.com/tarasglek/chatcraft.org/pull/349),[PR#353](https://github.com/tarasglek/chatcraft.org/pull/353) |
 | Amnish Singh Arora     | [Blog](https://dev.to/amnish04/getting-familiar-with-chatcraft-55mf) | [React Router wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-React-Router), [PR#342](https://github.com/tarasglek/chatcraft.org/pull/342), [PR#351](https://github.com/tarasglek/chatcraft.org/pull/351), [PPT](https://seneca-my.sharepoint.com/:p:/g/personal/asarora1_myseneca_ca/EdJajrXsnL5EooL7fOGuhJoB5KmJZutMC0dDu_5DafREwA?e=BdWJpy), [PR#348_Review](https://github.com/tarasglek/chatcraft.org/pull/348) |
 | Rachit Chawla          | [Blog](https://dev.to/rachit1313/empowering-web-development-a-journey-into-typescript-vite-and-open-source-contribution-50oh) | [PR344](https://github.com/tarasglek/chatcraft.org/pull/344) , [Typescript Wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-Typescript) , [Vite Wiki](https://github.com/humphd/osd700-winter-2024/wiki/Tech-Stack-%E2%80%90-Vite) |
+
+## Week 3
+
+|Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
+|------------------------|------------------|---------------------------------|
+| Katie Liu              |  Blog            | URL, URL, ...                   |
+| Yumei Wang             |  Blog            | URL, URL, ...    |        
+| Roy J. Wignarajah      | Blog | URL, URL, ... |
+| Mingming Ma            | Blog | URL, URL, ... |
+| Amnish Singh Arora            | Blog |[TTS PR#357](https://github.com/tarasglek/chatcraft.org/pull/357),[MicUX PR#369](https://github.com/tarasglek/chatcraft.org/pull/369),[Review_PR#361](https://github.com/tarasglek/chatcraft.org/pull/361), [Issue#354](https://github.com/tarasglek/chatcraft.org/issues/354), [Issue#368](https://github.com/tarasglek/chatcraft.org/issues/368) |
+| Rachit Chawla              |  Blog            | URL, URL, ...                   |
