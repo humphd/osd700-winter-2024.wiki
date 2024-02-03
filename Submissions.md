@@ -42,6 +42,6 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Katie Liu              |  [Blog](https://dev.to/katiel/chatcraft-week-4-release-11-pr-gmp) | [PR#371](https://github.com/tarasglek/chatcraft.org/pull/371),[PR#300 review](https://github.com/tarasglek/chatcraft.org/pull/369#pullrequestreview-1856911414) |
 | Yumei Wang             |  Blog           | URL, URL, ...    |        
 | Roy J. Wignarajah      |  [Blog](https://dev.to/rjwignar/chatcraft-adventures-4-50o7)           | [PR#375, ](https://github.com/tarasglek/chatcraft.org/pull/375) [PR#376, ](https://github.com/tarasglek/chatcraft.org/pull/376) [Issue#379, ](https://github.com/tarasglek/chatcraft.org/issues/379) |
-| Mingming Ma            |  [Blog](https://dev.to/mingming-ma/a-trick-to-know-inline-code-in-react-markdown-38ii)           | [PR#372](https://github.com/tarasglek/chatcraft.org/pull/372), [PR#358](https://github.com/tarasglek/chatcraft.org/pull/372), [PR#396 Review](https://github.com/tarasglek/chatcraft.org/pull/396) |
+| Mingming Ma            |  [Blog](https://dev.to/mingming-ma/a-trick-to-know-inline-code-in-react-markdown-38ii)           | [PR#372](https://github.com/tarasglek/chatcraft.org/pull/372) ,  [PR#286 Ongoing](https://github.com/tarasglek/chatcraft.org/pull/286) [PR#396 Review](https://github.com/tarasglek/chatcraft.org/pull/396) |
 | Amnish Singh Arora     |  Blog           | URL, URL, ... |
 | Rachit Chawla          |  Blog           | URL, URL, ...                   |
