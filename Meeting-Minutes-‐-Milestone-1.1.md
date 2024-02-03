@@ -22,3 +22,5 @@
 * Issue #324 - can be partially completed, will consult Yumei and Katie
 * Issue #374 - can be shipped this week after review
 
+## Due Date
+Friday, February 2, 2024, 6:00 pm
