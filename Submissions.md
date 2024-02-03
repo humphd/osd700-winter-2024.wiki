@@ -33,3 +33,15 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mingming Ma            | [Blog](https://dev.to/mingming-ma/minified-react-error-426-317k) | [PR#358](https://github.com/tarasglek/chatcraft.org/pull/358), [Review_PR#357](https://github.com/tarasglek/chatcraft.org/pull/357) |
 | Amnish Singh Arora            | [Blog](https://dev.to/amnish04/openai-has-text-to-speech-support-now-4mlp) |[TTS PR#357](https://github.com/tarasglek/chatcraft.org/pull/357),[MicUX PR#369](https://github.com/tarasglek/chatcraft.org/pull/369),[Review_PR#361](https://github.com/tarasglek/chatcraft.org/pull/361), [Issue#354](https://github.com/tarasglek/chatcraft.org/issues/354), [Issue#368](https://github.com/tarasglek/chatcraft.org/issues/368) |
 | Rachit Chawla              |  [Blog](https://dev.to/rachit1313/reflecting-on-a-week-with-chatcraft-my-open-source-journey-1n1h)            | [PR343](https://github.com/tarasglek/chatcraft.org/pull/343) , [Review_372](https://github.com/tarasglek/chatcraft.org/pull/372), [issue359](https://github.com/tarasglek/chatcraft.org/issues/359)                 |
+
+
+## Week 4
+
+|Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
+|------------------------|------------------|---------------------------------|
+| Katie Liu              |  Blog           | URL, URL, ...                   |
+| Yumei Wang             |  Blog           | URL, URL, ...    |        
+| Roy J. Wignarajah      |  Blog           | URL, URL, ... |
+| Mingming Ma            |  Blog           | URL, URL, ... |
+| Amnish Singh Arora     |  Blog           | URL, URL, ... |
+| Rachit Chawla          |  Blog           | URL, URL, ...                   |
