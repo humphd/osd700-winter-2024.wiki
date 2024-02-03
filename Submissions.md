@@ -39,7 +39,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Katie Liu              |  Blog           | URL, URL, ...                   |
+| Katie Liu              |  [Blog](https://dev.to/katiel/chatcraft-week-4-release-11-pr-gmp) | [PR#371](https://github.com/tarasglek/chatcraft.org/pull/371),[PR#300 review](https://github.com/tarasglek/chatcraft.org/pull/369#pullrequestreview-1856911414) |
 | Yumei Wang             |  Blog           | URL, URL, ...    |        
 | Roy J. Wignarajah      |  [Blog](https://dev.to/rjwignar/chatcraft-adventures-4-50o7)           | [PR#375, ](https://github.com/tarasglek/chatcraft.org/pull/375) [PR#376, ](https://github.com/tarasglek/chatcraft.org/pull/376) [Issue#379, ](https://github.com/tarasglek/chatcraft.org/issues/379) |
 | Mingming Ma            |  Blog           | URL, URL, ... |
