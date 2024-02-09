@@ -57,3 +57,14 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mingming Ma            |  [Blog](https://dev.to/mingming-ma/a-trick-to-know-inline-code-in-react-markdown-38ii)           | [PR#372](https://github.com/tarasglek/chatcraft.org/pull/372) ,  [PR#286 Ongoing](https://github.com/tarasglek/chatcraft.org/pull/286) [PR#396 Review](https://github.com/tarasglek/chatcraft.org/pull/396) |
 | Amnish Singh Arora     |  [Blog](https://dev.to/amnish04/taking-an-open-source-project-to-release-11-2ngg)           | [PR#357_Merged](https://github.com/tarasglek/chatcraft.org/pull/357), [PR#390_Merged](https://github.com/tarasglek/chatcraft.org/pull/390), [PR#393_Merged](https://github.com/tarasglek/chatcraft.org/pull/393), [PR#396_Opened](https://github.com/tarasglek/chatcraft.org/pull/396), [PR#357_Collab](https://github.com/tarasglek/chatcraft.org/pull/374), [PR#371_Review](https://github.com/tarasglek/chatcraft.org/pull/371) |
 | Rachit Chawla          |  [Blog](https://dev.to/rachit1313/reflecting-on-my-contribution-to-chatcraft-release-11-53pm)| [PR374](https://github.com/tarasglek/chatcraft.org/pull/374)  [PR372_Review](https://github.com/tarasglek/chatcraft.org/pull/372)              |
+
+## Week 5
+
+|Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
+|------------------------|------------------|---------------------------------|
+| Katie Liu              |  Blog            | URL, URL, ...                   |
+| Yumei Wang             |  Blog            | URL, URL, ...                   |        
+| Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
+| Mingming Ma            |  Blog            | URL, URL, ...                   |
+| Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
+| Rachit Chawla          |  Blog            | URL, URL, ...                   |
