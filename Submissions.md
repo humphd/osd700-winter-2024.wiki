@@ -64,7 +64,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |------------------------|------------------|---------------------------------|
 | Katie Liu              |  Blog            | URL, URL, ...                   |
 | Yumei Wang             |  Blog            | URL, URL, ...                   |        
-| Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
+| Roy J. Wignarajah      |  Blog            | [PR#408](https://github.com/tarasglek/chatcraft.org/pull/408), [PR#3 (github-to-sops)](https://github.com/tarasglek/github-to-sops/pull/3), ...                   |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
 | Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
 | Rachit Chawla          |  Blog            | URL, URL, ...                   |
