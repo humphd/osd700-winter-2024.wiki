@@ -64,7 +64,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |------------------------|------------------|---------------------------------|
 | Katie Liu              |  [Blog](https://dev.to/katiel/chatcraft-week-5-storing-multiple-providers-2mab) | [PR#421](https://github.com/tarasglek/chatcraft.org/pull/421), PR#286 reviews [[1]](https://github.com/tarasglek/chatcraft.org/pull/286#pullrequestreview-1867992290) [[2]](https://github.com/tarasglek/chatcraft.org/pull/286#pullrequestreview-1868465556), PR#419 reviews [[1]](https://github.com/tarasglek/chatcraft.org/pull/419#pullrequestreview-1868664848) [[2]](https://github.com/tarasglek/chatcraft.org/pull/419#issuecomment-1932781337), [PR#402 review](https://github.com/tarasglek/chatcraft.org/pull/402#pullrequestreview-1868835705) |
 | Yumei Wang             |  Blog            | URL, URL, ...                   |        
-| Roy J. Wignarajah      |  Blog            | [PR#408](https://github.com/tarasglek/chatcraft.org/pull/408), [PR#3 (github-to-sops)](https://github.com/tarasglek/github-to-sops/pull/3), ...                   |
+| Roy J. Wignarajah      |  [Blog](https://dev.to/rjwignar/chatcraft-adventures-5-2hb)            | [PR#408](https://github.com/tarasglek/chatcraft.org/pull/408), [PR#3 (github-to-sops)](https://github.com/tarasglek/github-to-sops/pull/3), ...                   |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
 | Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
 | Rachit Chawla          |  Blog            | URL, URL, ...                   |
