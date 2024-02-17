@@ -68,3 +68,14 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mingming Ma            |  [Blog](https://dev.to/mingming-ma/a-55-commit-pr-5d7o)            | [PR#286](https://github.com/tarasglek/chatcraft.org/pull/286) , [PR#407](https://github.com/tarasglek/chatcraft.org/pull/407), [PR#412](https://github.com/tarasglek/chatcraft.org/pull/412), [PR#430](https://github.com/tarasglek/chatcraft.org/pull/430) , [PR#396 review](https://github.com/tarasglek/chatcraft.org/pull/396) , [PR#408 review](https://github.com/tarasglek/chatcraft.org/pull/408)  ,  [PR#436 review](https://github.com/tarasglek/chatcraft.org/pull/436)            |
 | Amnish Singh Arora     |  [Blog](https://dev.to/amnish04/refactor-and-reboot-time-to-clear-backlog-in-open-source-4e3g)            | [PR#420_Merged](https://github.com/tarasglek/chatcraft.org/pull/420), [PR#419_Merged](https://github.com/tarasglek/chatcraft.org/pull/419), [PR#396_Merged](https://github.com/tarasglek/chatcraft.org/pull/396), [PR#369_Merged](https://github.com/tarasglek/chatcraft.org/pull/369), [PR#437_Reboot](https://github.com/tarasglek/chatcraft.org/pull/437), [PR#402_Review](https://github.com/tarasglek/chatcraft.org/pull/402), [PR#371_Review](https://github.com/tarasglek/chatcraft.org/pull/421)                   |
 | Rachit Chawla          |  [Blog](https://dev.to/rachit1313/chatcraft-release-12-contribution-recap-p2j)| [PR_406](https://github.com/tarasglek/chatcraft.org/pull/406/) , [Review_404](https://github.com/tarasglek/chatcraft.org/pull/404) , [Release 1.2](https://github.com/tarasglek/chatcraft.org/releases/tag/v1.2.0), [Opened_Issue_398](https://github.com/tarasglek/chatcraft.org/issues/398)                |
+
+## Week 6
+
+|Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
+|------------------------|------------------|---------------------------------|
+| Katie Liu              |  [Blog](https://dev.to/katiel/chatcraft-week-6-refactoring-code-mom) | [PR#421](https://github.com/tarasglek/chatcraft.org/pull/421), [Review#437](https://github.com/tarasglek/chatcraft.org/pull/437#pullrequestreview-1884150177), [Review#459](https://github.com/tarasglek/chatcraft.org/pull/459#pullrequestreview-1884244310) |
+| Yumei Wang             |  Blog            | URL, URL, ...                   |        
+| Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
+| Mingming Ma            |  Blog            | URL, URL, ...                   |
+| Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
+| Rachit Chawla          |  Blog            | URL, URL, ...                   |
