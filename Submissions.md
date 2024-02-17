@@ -74,7 +74,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
 | Katie Liu              |  [Blog](https://dev.to/katiel/chatcraft-week-6-refactoring-code-mom) | [PR#449](https://github.com/tarasglek/chatcraft.org/pull/449), [Review#437](https://github.com/tarasglek/chatcraft.org/pull/437#pullrequestreview-1884150177), [Review#459](https://github.com/tarasglek/chatcraft.org/pull/459#pullrequestreview-1884244310) |
-| Yumei Wang             |  Blog            | URL, URL, ...                   |        
+| Yumei Wang             |  [Blog](https://dev.to/wanggithub0/exploring-oauth-20-enabling-google-authentication-in-a-pure-browser-based-web-app-running-on-cloudflare-49jb)            | [PR#414](https://github.com/tarasglek/chatcraft.org/pull/414), [PR#468](https://github.com/tarasglek/chatcraft.org/pull/468),[PR#470](https://github.com/tarasglek/chatcraft.org/pull/470),[PR#471](https://github.com/tarasglek/chatcraft.org/pull/471),[review PR#302](https://github.com/tarasglek/chatcraft.org/pull/302)                |        
 | Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
 | Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
