@@ -73,7 +73,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Katie Liu              |  [Blog](https://dev.to/katiel/chatcraft-week-6-refactoring-code-mom) | [PR#421](https://github.com/tarasglek/chatcraft.org/pull/421), [Review#437](https://github.com/tarasglek/chatcraft.org/pull/437#pullrequestreview-1884150177), [Review#459](https://github.com/tarasglek/chatcraft.org/pull/459#pullrequestreview-1884244310) |
+| Katie Liu              |  [Blog](https://dev.to/katiel/chatcraft-week-6-refactoring-code-mom) | [PR#449](https://github.com/tarasglek/chatcraft.org/pull/449), [Review#437](https://github.com/tarasglek/chatcraft.org/pull/437#pullrequestreview-1884150177), [Review#459](https://github.com/tarasglek/chatcraft.org/pull/459#pullrequestreview-1884244310) |
 | Yumei Wang             |  Blog            | URL, URL, ...                   |        
 | Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
