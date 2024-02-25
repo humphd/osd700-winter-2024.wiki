@@ -88,5 +88,5 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Yumei Wang             |  [Blog](https://dev.to/wanggithub0/try-to-run-python-in-a-pure-browser-based-web-app-running-on-cloudflare-4hi8)            | [PR#477](https://github.com/tarasglek/chatcraft.org/pull/477), [Review#463](https://github.com/tarasglek/chatcraft.org/pull/463), [Review#481](https://github.com/tarasglek/chatcraft.org/pull/481)|        
 | Roy J. Wignarajah      |  [Blog](https://dev.to/rjwignar/chatcraft-adventures-7-492i)            | [PR#482](https://github.com/tarasglek/chatcraft.org/pull/482), [PR#472](https://github.com/tarasglek/chatcraft.org/pull/472), ...                   |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
-| Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
+| Amnish Singh Arora     |  [Blog](https://dev.to/amnish04/an-audio-player-hook-for-your-react-app-4gn9)            | [PR#484_Opened](https://github.com/tarasglek/chatcraft.org/pull/484), [PR#463_NeedsApproval](https://github.com/tarasglek/chatcraft.org/pull/463), [PR#479_Review](https://github.com/tarasglek/chatcraft.org/pull/479)                   |
 | Rachit Chawla          |  Blog            | URL, URL, ...                   |
