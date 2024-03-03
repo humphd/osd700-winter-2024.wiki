@@ -57,14 +57,14 @@ Each week one student will play the role of Sheriff (see [[How to be a Sheriff]]
 | 4 - Jan 29  | Planning 1.2, Release 1.1  | Primary - Roy, Backup - Yumei |
 | 5 - Feb 5   | Planning 1.3, Release 1.2  | Primary - Rachit, Backup - Amnish |
 | 6 - Feb 12  | Planning 1.4, Release 1.3  | Primary - Amnish, Backup - Roy| 
-| 7 - Feb 19  | Planning 1.5, Release 1.4  | Primary - Yumei, Backup - Katie |
+| 7 - Feb 19  | Planning 1.5  | Primary - Yumei, Backup - Katie |
 | Study Week  |                            |                             |
-| 8 - Mar 4   | Planning 1.6, Release 1.5  | Primary - Katie, Backup - Yumei |
-| 9 - Mar 11  | Planning 1.7, Release 1.6  | Primary - Yumei, Backup - Katie |
-| 10 - Mar 18 | Planning 1.8, Release 1.7  | Primary - Amnish, Backup - Mingming |
-| 11 - Mar 25 | Planning 1.9, Release 1.8  | Primary - Mingming, Backup - Amnish |
-| 12 - Apr 1  | Planning 2.0a, Release 1.9 | Primary - Roy, Backup - Mingming |
-| 13 - Apr 8  | Release 2.0a               | Primary - Rachit, Backup - TBD |
+| 8 - Mar 4   | Planning 1.5, Release 1.4  | Primary - Katie, Backup - Yumei |
+| 9 - Mar 11  | Planning 1.6, Release 1.5  | Primary - Yumei, Backup - Katie |
+| 10 - Mar 18 | Planning 1.7, Release 1.6  | Primary - Amnish, Backup - Mingming |
+| 11 - Mar 25 | Planning 1.8, Release 1.7  | Primary - Mingming, Backup - Amnish |
+| 12 - Apr 1  | Planning 1.9, Release 1.8  | Primary - Roy, Backup - Mingming |
+| 13 - Apr 8  | Planning 2.0, Release 1.9  | Primary - Rachit, Backup - TBD |
 | 14 - Apr 15 | Release 2.0                | Primary - Katie, Backup - Roy|
 
 ## Resources
