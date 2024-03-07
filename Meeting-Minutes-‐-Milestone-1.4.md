@@ -12,7 +12,7 @@
 1. Issues for 1.5
 1. Release 1.4 Due Date/Cutoff
 
-## [Milestone 1.3 Items](https://github.com/tarasglek/chatcraft.org/milestone/4?closed=1)
+## [Milestone 1.4 Items](https://github.com/tarasglek/chatcraft.org/milestone/4?closed=1)
 * [Issue #457](https://github.com/tarasglek/chatcraft.org/issues/457) - [PR #463](https://github.com/tarasglek/chatcraft.org/pull/463) available, reviewed and approved, Amnish to rebase and merge
 * [Issue #365](https://github.com/tarasglek/chatcraft.org/issues/365) - [PR #472](https://github.com/tarasglek/chatcraft.org/pull/472) available, debugging still in progress, may push to Release 1.5
 * [Issue #478](https://github.com/tarasglek/chatcraft.org/issues/478) - [PR #479](https://github.com/tarasglek/chatcraft.org/pull/479) available and ready for review, Dave and Amnish to review
@@ -27,7 +27,7 @@
 * [Issue #391](https://github.com/tarasglek/chatcraft.org/issues/391) - [PR #484](https://github.com/tarasglek/chatcraft.org/pull/484) merged last week
 
 
-## Milestone 1.4 Items
+## Milestone 1.5 Items
 * [Issue #480](https://github.com/tarasglek/chatcraft.org/issues/480) - Newly discovered share chat bug in production, Rachit and Roy to tackle, see insights from meeting [here](https://github.com/tarasglek/chatcraft.org/issues/480#issuecomment-1981768464)
 * [Issue #312](https://github.com/tarasglek/chatcraft.org/issues/312) - Partially solved, Yumei to create follow up PR to add spinner and solve remaining subtasks
 
