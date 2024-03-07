@@ -90,3 +90,14 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mingming Ma            |  [Blog](https://dev.to/mingming-ma/image-compression-part-2-3m6k)            | [PR#458](https://github.com/tarasglek/chatcraft.org/pull/458)  , [PR#483_NeedsApproval](https://github.com/tarasglek/chatcraft.org/pull/483)                 |
 | Amnish Singh Arora     |  [Blog](https://dev.to/amnish04/an-audio-player-hook-for-your-react-app-4gn9)            | [PR#484_Opened](https://github.com/tarasglek/chatcraft.org/pull/484), [PR#463_NeedsApproval](https://github.com/tarasglek/chatcraft.org/pull/463), [PR#479_Review](https://github.com/tarasglek/chatcraft.org/pull/479)                   |
 | Rachit Chawla          |  [Blog](https://dev.to/rachit1313/continuing-contributions-to-chatcraftorg-9nd)            | [PR481_needsApproval](https://github.com/tarasglek/chatcraft.org/pull/481) , [Filed Issue #480 - bug](https://github.com/tarasglek/chatcraft.org/issues/480)|
+
+## Week 8
+
+|Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
+|------------------------|------------------|---------------------------------|
+| Katie Liu              |  Blog            | [PR#479](https://github.com/tarasglek/chatcraft.org/pull/479) |
+| Yumei Wang             |  Blog            | URL, URL, ...                   |        
+| Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
+| Mingming Ma            |  Blog            | URL, URL, ...                   |
+| Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
+| Rachit Chawla          |  Blog            | URL, URL, ...                   |
