@@ -27,9 +27,13 @@
 * [Issue #391](https://github.com/tarasglek/chatcraft.org/issues/391) - [PR #484](https://github.com/tarasglek/chatcraft.org/pull/484) merged last week
 
 
-## Milestone 1.5 Items
+## Milestone 1.5 Main Focus Items
 * [Issue #480](https://github.com/tarasglek/chatcraft.org/issues/480) - Newly discovered share chat bug in production, Rachit and Roy to tackle, see insights from meeting [here](https://github.com/tarasglek/chatcraft.org/issues/480#issuecomment-1981768464)
 * [Issue #312](https://github.com/tarasglek/chatcraft.org/issues/312) - Partially solved, Yumei to create follow up PR to add spinner and solve remaining subtasks
+* [Issue #401](https://github.com/tarasglek/chatcraft.org/issues/401) - Katie to continue tackling
+* [Issue #325](https://github.com/tarasglek/chatcraft.org/issues/325) - Roy to tackle
+* [Issue #124](https://github.com/tarasglek/chatcraft.org/issues/124) - Mingming to tackle
+* [Issue #400](https://github.com/tarasglek/chatcraft.org/issues/400) - Amnish to tackle
 
 ## Due Date
 Friday, March 8, 2024, 5:00 pm
