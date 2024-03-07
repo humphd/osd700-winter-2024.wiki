@@ -14,7 +14,7 @@
 
 ## [Milestone 1.4 Items](https://github.com/tarasglek/chatcraft.org/milestone/4?closed=1)
 * [Issue #457](https://github.com/tarasglek/chatcraft.org/issues/457) - [PR #463](https://github.com/tarasglek/chatcraft.org/pull/463) available, reviewed and approved, Amnish to rebase and merge
-* [Issue #365](https://github.com/tarasglek/chatcraft.org/issues/365) - [PR #472](https://github.com/tarasglek/chatcraft.org/pull/472) available, debugging still in progress, may push to Release 1.5
+* [Issue #365](https://github.com/tarasglek/chatcraft.org/issues/365) - [PR #472](https://github.com/tarasglek/chatcraft.org/pull/472) available, Roy to continue debugging, may push to Release 1.5
 * [Issue #478](https://github.com/tarasglek/chatcraft.org/issues/478) - [PR #479](https://github.com/tarasglek/chatcraft.org/pull/479) available and ready for review, Dave and Amnish to review
 * [Issue #388](https://github.com/tarasglek/chatcraft.org/issues/388) - [PR #481](https://github.com/tarasglek/chatcraft.org/pull/481) available, Rachit to make small [change](https://github.com/tarasglek/chatcraft.org/pull/481#issuecomment-1981288022), Yumei to review
 * [Issue #460](https://github.com/tarasglek/chatcraft.org/issues/460) - [PR #482](https://github.com/tarasglek/chatcraft.org/pull/482) available, Roy to finish coding, Mingming to review
