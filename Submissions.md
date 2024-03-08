@@ -96,7 +96,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
 | Katie Liu              |  Blog            | [PR#479](https://github.com/tarasglek/chatcraft.org/pull/479), [Review#485](https://github.com/tarasglek/chatcraft.org/pull/485#pullrequestreview-1924071095), [triage wiki](https://github.com/humphd/osd700-winter-2024/wiki/Meeting-Minutes-%E2%80%90-Milestone-1.4) |
-| Yumei Wang             |  Blog            | URL, URL, ...                   |        
+| Yumei Wang             |  [Blog](https://dev.to/wanggithub0/running-python-scripts-in-chatcraft-with-python-wasi-3lcm)            | [PR#485](https://github.com/tarasglek/chatcraft.org/pull/485), [Review #483](https://github.com/tarasglek/chatcraft.org/pull/483), [Review #481](https://github.com/tarasglek/chatcraft.org/pull/481)|        
 | Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
 | Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
