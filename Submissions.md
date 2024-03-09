@@ -99,5 +99,5 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Yumei Wang             |  [Blog](https://dev.to/wanggithub0/running-python-scripts-in-chatcraft-with-python-wasi-3lcm)            | [PR#485](https://github.com/tarasglek/chatcraft.org/pull/485), [Review #483](https://github.com/tarasglek/chatcraft.org/pull/483), [Review #481](https://github.com/tarasglek/chatcraft.org/pull/481)|        
 | Roy J. Wignarajah      |  [Blog](https://dev.to/rjwignar/chatcraft-adventures-7-167b)            | [PR#488](https://github.com/tarasglek/chatcraft.org/pull/488) |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
-| Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
+| Amnish Singh Arora     |  Blog            | [PR#486_Merged](https://github.com/tarasglek/chatcraft.org/pull/486), [PR#487_Merged](https://github.com/tarasglek/chatcraft.org/pull/487), [PR#463_Merged](https://github.com/tarasglek/chatcraft.org/pull/463), [PR#479_Review](https://github.com/tarasglek/chatcraft.org/pull/479)                   |
 | Rachit Chawla          |  Blog            | URL, URL, ...                   |
