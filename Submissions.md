@@ -101,3 +101,14 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mingming Ma            |  [Blog](https://dev.to/mingming-ma/learning-cache-59mj)            | [PR#483](https://github.com/tarasglek/chatcraft.org/pull/483), [Review #482](https://github.com/tarasglek/chatcraft.org/pull/482)                |
 | Amnish Singh Arora     |  [Blog](https://dev.to/amnish04/getting-an-open-source-project-on-track-for-release-5hk5#release-v140)            | [PR#486_Merged](https://github.com/tarasglek/chatcraft.org/pull/486), [PR#487_Merged](https://github.com/tarasglek/chatcraft.org/pull/487), [PR#463_Merged](https://github.com/tarasglek/chatcraft.org/pull/463), [PR#479_Review](https://github.com/tarasglek/chatcraft.org/pull/479)                   |
 | Rachit Chawla          |  [Blog](https://dev.to/rachit1313/release-14-contributions-chatcraftorg-4jib)            | [PR_481_Merged](https://github.com/tarasglek/chatcraft.org/pull/481), [PR_483_Review](https://github.com/tarasglek/chatcraft.org/pull/483)             |
+
+## Week 9
+
+|Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
+|------------------------|------------------|---------------------------------|
+| Katie Liu              |  Blog            | [PR#498](https://github.com/tarasglek/chatcraft.org/pull/498), [Review#492](https://github.com/tarasglek/chatcraft.org/pull/492#pullrequestreview-1938151470) |
+| Yumei Wang             |  Blog            | URL, URL, ...                   |        
+| Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
+| Mingming Ma            |  Blog            | URL, URL, ...                   |
+| Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
+| Rachit Chawla          |  Blog            | URL, URL, ...                   |
