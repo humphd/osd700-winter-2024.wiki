@@ -107,7 +107,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
 | Katie Liu              |  Blog            | [PR#498](https://github.com/tarasglek/chatcraft.org/pull/498), [Review#492](https://github.com/tarasglek/chatcraft.org/pull/492#pullrequestreview-1938151470) |
-| Yumei Wang             |  [Blog](https://dev.to/wanggithub0/running-ruby-scripts-in-chatcraft-with-python-wasi-25pd)            | [PR#492](https://github.com/tarasglek/chatcraft.org/pull/492), [Review#498](https://github.com/tarasglek/chatcraft.org/pull/498),[Reivew#495](https://github.com/tarasglek/chatcraft.org/pull/495) ,[Review#490](https://github.com/tarasglek/chatcraft.org/pull/490)                |        
+| Yumei Wang             |  [Blog](https://dev.to/wanggithub0/running-ruby-scripts-in-chatcraft-with-python-wasi-25pd)            | [PR#492](https://github.com/tarasglek/chatcraft.org/pull/492), [Review#498](https://github.com/tarasglek/chatcraft.org/pull/498), [Reivew#495](https://github.com/tarasglek/chatcraft.org/pull/495), [Review#490](https://github.com/tarasglek/chatcraft.org/pull/490)                |        
 | Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
 | Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
