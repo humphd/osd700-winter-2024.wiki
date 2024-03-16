@@ -106,7 +106,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Katie Liu              |  Blog            | [PR#498](https://github.com/tarasglek/chatcraft.org/pull/498), [Review#492](https://github.com/tarasglek/chatcraft.org/pull/492#pullrequestreview-1938151470) |
+| Katie Liu              |  [Blog](https://dev.to/katiel/chatcraft-week-9-free-model-provider-386n) | [PR#498](https://github.com/tarasglek/chatcraft.org/pull/498), [Review#492](https://github.com/tarasglek/chatcraft.org/pull/492#pullrequestreview-1938151470) |
 | Yumei Wang             |  [Blog](https://dev.to/wanggithub0/running-ruby-scripts-in-chatcraft-with-python-wasi-25pd)            | [PR#492](https://github.com/tarasglek/chatcraft.org/pull/492), [Review#498](https://github.com/tarasglek/chatcraft.org/pull/498), [Reivew#495](https://github.com/tarasglek/chatcraft.org/pull/495), [Review#490](https://github.com/tarasglek/chatcraft.org/pull/490)                |        
 | Roy J. Wignarajah      |  [Blog](https://dev.to/rjwignar/chatcraft-adventures-9-troubleshooting-with-git-grep-48pg)            | [Review#493](https://github.com/tarasglek/chatcraft.org/pull/493#pullrequestreview-1934945015), [PR#482](https://github.com/tarasglek/chatcraft.org/pull/482), [PR#506](https://github.com/tarasglek/chatcraft.org/pull/506) |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
