@@ -111,4 +111,4 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Roy J. Wignarajah      |  [Blog](https://dev.to/rjwignar/chatcraft-adventures-9-troubleshooting-with-git-grep-48pg)            | [Review#493](https://github.com/tarasglek/chatcraft.org/pull/493#pullrequestreview-1934945015), [PR#482](https://github.com/tarasglek/chatcraft.org/pull/482), [PR#506](https://github.com/tarasglek/chatcraft.org/pull/506) |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
 | Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
-| Rachit Chawla          |  Blog            | URL, URL, ...                   |
+| Rachit Chawla          |  Blog            |  [PR_490_Merged](https://github.com/tarasglek/chatcraft.org/pull/490), [Issue_480_in_progress](https://github.com/tarasglek/chatcraft.org/issues/480), [Review_PR_506](https://github.com/tarasglek/chatcraft.org/pull/506)               |
