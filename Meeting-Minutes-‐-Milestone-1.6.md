@@ -32,7 +32,7 @@ A list of issues for 1.6 that don't have a PR yet.
 5. [ Create an index of shared chatcraft chats in R2 #425 ](https://github.com/tarasglek/chatcraft.org/issues/425) - Yumei had some questions that sparked a healthy discussion. She says she can finish this release.
 6. [ Custom AI Completion Endpoint #503 ](https://github.com/tarasglek/chatcraft.org/issues/503) - Katie had a few questions and had a discussion with Professor. She says she can finish this release.
 
-Some issues were also moved to [Release 1.4](https://github.com/tarasglek/chatcraft.org/milestone/4). We currently have a total of 12 issues for next release.
+Some issues were also moved to [Release 1.7](https://github.com/tarasglek/chatcraft.org/milestone/7). We currently have a total of 11 issues for next release.
 
 ## Other Decisions Taken
 
