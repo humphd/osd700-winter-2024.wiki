@@ -19,7 +19,7 @@
 1. [Add multiple image compression options #513](https://github.com/tarasglek/chatcraft.org/pull/513) - Mingming is almost done with this. Should be finished by end of release.
 2. [Create an index of shared chatcraft chats in R2 #512](https://github.com/tarasglek/chatcraft.org/pull/512) - Yumei had some questions, but says can finish this release.
 3. [User's Shared Chats directly accessibly from UI again #506](https://github.com/tarasglek/chatcraft.org/pull/506) - Roy made a quick fix, but professor asked to use hard redirect (with `window.location`) as the fix. Should be done this release.
-4. [Add ChatCraftAttachment #474](https://github.com/tarasglek/chatcraft.org/pull/474) - Had a discussion about which direction to go with ChatCraft attachments (blobs vs base64 urls). Professor is working on it, but will not be finished this week.
+4. [Add ChatCraftAttachment #474](https://github.com/tarasglek/chatcraft.org/pull/474) - Had a discussion about [Atom feeds](https://docs.oracle.com/en/cloud/saas/human-resources/24a/faihm/atom-feeds.html#s20080278) which direction to go with ChatCraft attachments (blobs vs base64 urls). Professor is working on it, but will not be finished this week.
 
 ## Release 1.6 Issues
 
