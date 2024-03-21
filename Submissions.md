@@ -112,3 +112,14 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mingming Ma            |  [Blog](https://dev.to/mingming-ma/adding-new-feature-through-small-changes-14d9)   | [PR#493](https://github.com/tarasglek/chatcraft.org/pull/493)    |
 | Amnish Singh Arora     |  [Youtube Video](https://www.youtube.com/watch?v=iW3JMSIf-Xo)            |[PR#495_Merged](https://github.com/tarasglek/chatcraft.org/pull/495), [PR#497_Worked](https://github.com/tarasglek/chatcraft.org/pull/497), [PR#493_Review](https://github.com/tarasglek/chatcraft.org/pull/493)                   |
 | Rachit Chawla          |  [Blog](https://dev.to/rachit1313/release-15-contributions-chatcraftorg-1f7)            |  [PR_490_Merged](https://github.com/tarasglek/chatcraft.org/pull/490), [Issue_480_in_progress](https://github.com/tarasglek/chatcraft.org/issues/480), [Review_PR_506](https://github.com/tarasglek/chatcraft.org/pull/506)               |
+
+## Week 10
+
+|Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
+|------------------------|------------------|---------------------------------|
+| Katie Liu              |  Blog | [PR#517](https://github.com/tarasglek/chatcraft.org/pull/517) |
+| Yumei Wang             |  Blog            | URL, URL, ...                   |        
+| Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
+| Mingming Ma            |  Blog            | URL, URL, ...                   |
+| Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
+| Rachit Chawla          |  Blog            | URL, URL, ...                   |
