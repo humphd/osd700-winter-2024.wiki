@@ -38,4 +38,4 @@ Some issues were also moved to [Release 1.7](https://github.com/tarasglek/chatcr
 
 1. [Better images preview behaviour #505](https://github.com/tarasglek/chatcraft.org/issues/505) - Professor suggested in today's triage that we can rather open the image in a new tab rather than implementing zoom and pulling a new library
 2. [Proposal: /http command to run arbitrary HTTP requests from CloudFlare #473](https://github.com/tarasglek/chatcraft.org/issues/473) - Closed as not planned as we are rather focusing to support custom web handlers in [#507](https://github.com/tarasglek/chatcraft.org/issues/507)
-3. [ Show Feed to user #514 ](https://github.com/tarasglek/chatcraft.org/issues/514) - Yumei had some questions that sparked a healthy discussion about [Atom feeds](https://docs.oracle.com/en/cloud/saas/human-resources/24a/faihm/atom-feeds.html#s20080278).
+3. [ Show Feed to user #514 ](https://github.com/tarasglek/chatcraft.org/issues/514) - Yumei had some questions that sparked a healthy discussion about [Atom feeds](https://en.wikipedia.org/wiki/Atom_(web_standard)).
