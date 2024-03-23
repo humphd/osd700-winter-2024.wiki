@@ -119,7 +119,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |------------------------|------------------|---------------------------------|
 | Katie Liu              |  [Blog](https://dev.to/katiel/chatcraft-week-10-follow-up-issues-3fed) | [PR#517](https://github.com/tarasglek/chatcraft.org/pull/517), [Review#506](https://github.com/tarasglek/chatcraft.org/pull/506#pullrequestreview-1953253387), [Review#520](https://github.com/tarasglek/chatcraft.org/pull/520#pullrequestreview-1953762729) |
 | Yumei Wang             |  [Blog](https://dev.to/wanggithub0/my-journey-with-cloudflare-workers-learning-and-implementing-feeds-296o)            | [PR#512](https://github.com/tarasglek/chatcraft.org/pull/512), [Review#516](https://github.com/tarasglek/chatcraft.org/pull/516)                   |        
-| Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
+| Roy J. Wignarajah      |  [Blog](https://dev.to/rjwignar/chatcraft-adventures-10-3da3)            | [PR#506](https://github.com/tarasglek/chatcraft.org/pull/506) |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
 | Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
 | Rachit Chawla          |  Blog            | URL, URL, ...                   |
