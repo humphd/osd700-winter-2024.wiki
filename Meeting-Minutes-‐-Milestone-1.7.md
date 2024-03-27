@@ -22,7 +22,8 @@
 4. [/ - Keyboard shortcut to focus on current chat prompt input #527](https://github.com/tarasglek/chatcraft.org/pull/527) - Professor said to check the hook `use-key-down-handler` , should be finished by end of release.
 5. [Add Nomnoml Renderer #526](https://github.com/tarasglek/chatcraft.org/pull/526) Need updates for handeling failing situation, should be finished by end of release.
 6. [Implement initial version of web handlers #519](https://github.com/tarasglek/chatcraft.org/pull/519) - Amnish has the questions about yaml, might be finished by end of release.
-7. [Add ChatCraftAttachment #474](https://github.com/tarasglek/chatcraft.org/pull/474) - Professor is working on the design, will not be finished this week.
+7. [Create an index of shared chatcraft chats in R2 #512](https://github.com/tarasglek/chatcraft.org/pull/512) - Yumei filed a issue to find better lib than `cheerio`, should be finished by end of release.
+8. [Add ChatCraftAttachment #474](https://github.com/tarasglek/chatcraft.org/pull/474) - Professor is working on the design, will not be finished this week.
 
 ## Release 1.7 Issues
 
