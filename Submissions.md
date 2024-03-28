@@ -128,7 +128,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Katie Liu              |  Blog            | [PR #537](https://github.com/tarasglek/chatcraft.org/pull/537), Review PR #535 [1](https://github.com/tarasglek/chatcraft.org/pull/535#pullrequestreview-1965050116) |
+| Katie Liu              |  Blog            | [PR #537](https://github.com/tarasglek/chatcraft.org/pull/537), Review PR #535 [[1]](https://github.com/tarasglek/chatcraft.org/pull/535#pullrequestreview-1965050116) |
 | Yumei Wang             |  Blog            | URL, URL, ...                   |        
 | Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
