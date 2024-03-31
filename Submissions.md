@@ -132,5 +132,5 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Yumei Wang             |  [Blog](https://dev.to/wanggithub0/generating-a-custom-rss-feed-with-cloudflare-workers-a-step-by-step-guide-2m34)            | [PR #512](https://github.com/tarasglek/chatcraft.org/pull/512), [Review PR #526](https://github.com/tarasglek/chatcraft.org/pull/526),[Review PR #531](https://github.com/tarasglek/chatcraft.org/pull/531)                  |        
 | Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
-| Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
+| Amnish Singh Arora     |  Blog            | [PR#533_Merged](https://github.com/tarasglek/chatcraft.org/pull/533), [PR#543_Opened](https://github.com/tarasglek/chatcraft.org/pull/543), [PR#519_Worked](https://github.com/tarasglek/chatcraft.org/pull/519), [PR#530_Review](https://github.com/tarasglek/chatcraft.org/pull/530), [PR#539_Review](https://github.com/tarasglek/chatcraft.org/pull/539)                   |
 | Rachit Chawla          |  Blog            | URL, URL, ...                   |
