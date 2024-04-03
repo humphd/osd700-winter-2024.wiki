@@ -134,3 +134,14 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mingming Ma            |  [Blog](https://dev.to/mingming-ma/create-toasts-from-outside-of-react-components-122a)            | [PR#539](https://github.com/tarasglek/chatcraft.org/pull/539), [PR#531 not merged](https://github.com/tarasglek/chatcraft.org/pull/531) , [PR#530_Review](https://github.com/tarasglek/chatcraft.org/pull/530) ,   [Triage Notes](https://github.com/humphd/osd700-winter-2024/wiki/Meeting-Minutes-%E2%80%90-Milestone-1.7)                    |
 | Amnish Singh Arora     |  [Blog](https://dev.to/amnish04/iterating-on-web-handlers-implementation-1e30)            | [PR#533_Merged](https://github.com/tarasglek/chatcraft.org/pull/533), [PR#543_Opened](https://github.com/tarasglek/chatcraft.org/pull/543), [PR#519_Worked](https://github.com/tarasglek/chatcraft.org/pull/519), [PR#530_Review](https://github.com/tarasglek/chatcraft.org/pull/530), [PR#539_Review](https://github.com/tarasglek/chatcraft.org/pull/539)                   |
 | Rachit Chawla          |  [Blog](https://dev.to/rachit1313/release-17-contributions-chatcraftorg-4enl)            | [PR_535_Merged](https://github.com/tarasglek/chatcraft.org/pull/535)                   |
+
+## Week 12
+
+|Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
+|------------------------|------------------|---------------------------------|
+| Katie Liu              |  Blog            | [PR #530](https://github.com/tarasglek/chatcraft.org/pull/530) |
+| Yumei Wang             |  Blog            | URL, URL, ...                   |        
+| Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
+| Mingming Ma            |  Blog            | URL, URL, ...                   |
+| Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
+| Rachit Chawla          |  Blog            | URL, URL, ...                   |
