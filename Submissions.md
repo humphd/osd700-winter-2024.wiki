@@ -141,7 +141,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |------------------------|------------------|---------------------------------|
 | Katie Liu              |  [Blog](https://dev.to/katiel/chatcraft-week-12-pr-merged-and-follow-ups-3l1n) | [PR #530](https://github.com/tarasglek/chatcraft.org/pull/530), [PR #556](https://github.com/tarasglek/chatcraft.org/pull/556), [PR #562](https://github.com/tarasglek/chatcraft.org/pull/562), [Review #554](https://github.com/tarasglek/chatcraft.org/pull/554), [Review #557](https://github.com/tarasglek/chatcraft.org/pull/557), [Review #559](https://github.com/tarasglek/chatcraft.org/pull/559), [Review #549](https://github.com/tarasglek/chatcraft.org/pull/549) |
 | Yumei Wang             |  [Blog](https://dev.to/wanggithub0/show-feed-to-chatcraft-users-512)            | [PR #546](https://github.com/tarasglek/chatcraft.org/pull/546), [Review #531](https://github.com/tarasglek/chatcraft.org/pull/531)                  |        
-| Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
+| Roy J. Wignarajah      |  [Blog](https://dev.to/rjwignar/chatcraft-adventures-12-slash-commands-1928)            | [PR#567](https://github.com/tarasglek/chatcraft.org/pull/567)                  |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
 | Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
 | Rachit Chawla          |  Blog            | URL, URL, ...                   |
