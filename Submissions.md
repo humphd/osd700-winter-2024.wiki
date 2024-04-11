@@ -145,3 +145,14 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mingming Ma            |  [Blog](https://dev.to/mingming-ma/base64-data-of-dalle-3-response-4m47)            | [PR#531](https://github.com/tarasglek/chatcraft.org/pull/531), [PR#549](https://github.com/tarasglek/chatcraft.org/pull/549), [PR#565](https://github.com/tarasglek/chatcraft.org/pull/565), [PR#559 Review](https://github.com/tarasglek/chatcraft.org/pull/559)                |
 | Amnish Singh Arora     |  [Blog](https://dev.to/amnish04/adding-a-code-editor-to-your-react-app-48ih)            | [PR#554_Merged](https://github.com/tarasglek/chatcraft.org/pull/554), [PR#557_Merged](https://github.com/tarasglek/chatcraft.org/pull/557), [PR#560_Merged](https://github.com/tarasglek/chatcraft.org/pull/560), [PR#556_Review](https://github.com/tarasglek/chatcraft.org/pull/556), [PR#546_Review](https://github.com/tarasglek/chatcraft.org/pull/546)                   |
 | Rachit Chawla          |  [Blog](https://dev.to/rachit1313/release-18-contributions-chatcraftorg-4la0)            | [PR_559_Merged](https://github.com/tarasglek/chatcraft.org/pull/559) , [PR_545_Review](https://github.com/tarasglek/chatcraft.org/pull/545) , [ PR_558_Review](https://github.com/tarasglek/chatcraft.org/pull/558)                 |
+
+## Week 13
+
+|Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
+|------------------------|------------------|---------------------------------|
+| Katie Liu              |  Blog            | [Review #577](https://github.com/tarasglek/chatcraft.org/pull/577), [Review #579](https://github.com/tarasglek/chatcraft.org/pull/579) |
+| Yumei Wang             |  Blog            | URL, URL, ...                   |        
+| Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
+| Mingming Ma            |  Blog            | URL, URL, ...                   |
+| Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
+| Rachit Chawla          |  Blog            | URL, URL, ...                   |
