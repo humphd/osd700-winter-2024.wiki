@@ -151,7 +151,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
 | Katie Liu              |  Blog            | [PR#584](https://github.com/tarasglek/chatcraft.org/pull/584), [Review#577](https://github.com/tarasglek/chatcraft.org/pull/577), [Review#579](https://github.com/tarasglek/chatcraft.org/pull/579), [Review#575](https://github.com/tarasglek/chatcraft.org/pull/575), [Review#582](https://github.com/tarasglek/chatcraft.org/pull/582) |
-| Yumei Wang             |  Blog            | URL, URL, ...                   |        
+| Yumei Wang             |  [Blog](https://dev.to/wanggithub0/optimize-feed-in-chatcraft-56bo)            | [PR#573](https://github.com/tarasglek/chatcraft.org/pull/573), [PR#574](https://github.com/tarasglek/chatcraft.org/pull/574), [Review#584](https://github.com/tarasglek/chatcraft.org/pull/584)                   |        
 | Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
 | Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
