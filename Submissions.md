@@ -156,3 +156,14 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mingming Ma            |  [Blog](https://dev.to/mingming-ma/thoughts-about-ai-on-ui-design-6c4)            | [PR566](https://github.com/tarasglek/chatcraft.org/pull/566)   , [PR#575](https://github.com/tarasglek/chatcraft.org/pull/575) , [PR584#Review](https://github.com/tarasglek/chatcraft.org/pull/584)   |
 | Amnish Singh Arora     |  [Blog](https://dev.to/amnish04/chatcraft-20-is-almost-here-3b8a)            | [PR#581_Merged](https://github.com/tarasglek/chatcraft.org/pull/581), [PR#582_Merged](https://github.com/tarasglek/chatcraft.org/pull/582), [PR#579_Review](https://github.com/tarasglek/chatcraft.org/pull/579), [PR#577_Help](https://github.com/tarasglek/chatcraft.org/pull/577), [PR#573_Review](https://github.com/tarasglek/chatcraft.org/pull/573) |
 | Rachit Chawla          |  Blog            | URL, URL, ...                   |
+
+## Week 14
+
+|Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
+|------------------------|------------------|---------------------------------|
+| Katie Liu              |  Blog            | [PR #597](https://github.com/tarasglek/chatcraft.org/pull/597), [Review #592](https://github.com/tarasglek/chatcraft.org/pull/592), [Review #595](https://github.com/tarasglek/chatcraft.org/pull/595) |
+| Yumei Wang             |  Blog            | URL, URL, ...                   |        
+| Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
+| Mingming Ma            |  Blog            | URL, URL, ...                   |
+| Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
+| Rachit Chawla          |  Blog            | URL, URL, ...                   |
