@@ -161,7 +161,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Katie Liu              |  Blog            | [PR #597](https://github.com/tarasglek/chatcraft.org/pull/597), [Review #592](https://github.com/tarasglek/chatcraft.org/pull/592), [Review #595](https://github.com/tarasglek/chatcraft.org/pull/595), [Review #598](https://github.com/tarasglek/chatcraft.org/pull/598), [Review #602](https://github.com/tarasglek/chatcraft.org/pull/602), [Review #601](https://github.com/tarasglek/chatcraft.org/pull/601) |
+| Katie Liu              |  Blog            | [PR #597](https://github.com/tarasglek/chatcraft.org/pull/597), [Review #592](https://github.com/tarasglek/chatcraft.org/pull/592), [Review #595](https://github.com/tarasglek/chatcraft.org/pull/595), [Review #598](https://github.com/tarasglek/chatcraft.org/pull/598), [Review #602](https://github.com/tarasglek/chatcraft.org/pull/602), [Review #601](https://github.com/tarasglek/chatcraft.org/pull/601), [Review #600](https://github.com/tarasglek/chatcraft.org/pull/600) |
 | Yumei Wang             |  [Blog](https://dev.to/wanggithub0/contributing-to-open-source-project-chatcraft-1dh3)            | [PR #598](https://github.com/tarasglek/chatcraft.org/pull/598),   [Review #597](https://github.com/tarasglek/chatcraft.org/pull/597),[Review #601](https://github.com/tarasglek/chatcraft.org/pull/601)                |        
 | Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
