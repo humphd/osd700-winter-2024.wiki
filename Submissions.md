@@ -165,5 +165,5 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Yumei Wang             |  [Blog](https://dev.to/wanggithub0/contributing-to-open-source-project-chatcraft-1dh3)            | [PR #598](https://github.com/tarasglek/chatcraft.org/pull/598),   [Review #597](https://github.com/tarasglek/chatcraft.org/pull/597),[Review #601](https://github.com/tarasglek/chatcraft.org/pull/601)                |        
 | Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
 | Mingming Ma            |  Blog            | URL, URL, ...                   |
-| Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
+| Amnish Singh Arora     |  Blog            | [PR#602_Merged](https://github.com/tarasglek/chatcraft.org/pull/602), [PR#592_Review](https://github.com/tarasglek/chatcraft.org/pull/592), [PR#589_Review](https://github.com/tarasglek/chatcraft.org/pull/589), [PR#598_Review](https://github.com/tarasglek/chatcraft.org/pull/598), [PR#591_Review](https://github.com/tarasglek/chatcraft.org/pull/591)                   |
 | Rachit Chawla          |  Blog            | URL, URL, ...                   |
