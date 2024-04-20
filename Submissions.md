@@ -1,17 +1,5 @@
 Each student is responsible to keep this page updated weekly with all progress on their efforts.
 
-## Week X
-
-|Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
-|------------------------|------------------|---------------------------------|
-| Katie Liu              |  Blog            | URL, URL, ...                   |
-| Yumei Wang             |  Blog            | URL, URL, ...                   |        
-| Roy J. Wignarajah      |  Blog            | URL, URL, ...                   |
-| Mingming Ma            |  Blog            | URL, URL, ...                   |
-| Amnish Singh Arora     |  Blog            | URL, URL, ...                   |
-| Rachit Chawla          |  Blog            | URL, URL, ...                   |
-
-
 ## Week 1
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
